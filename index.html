@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S.NIVETHA | Portfolio</title>
+
+<!-- Font Awesome for Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+/* GENERAL STYLES */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+header {
+    padding: 20px;
+    background: #020617;
+    text-align: center;
+}
+
+header h2 {
+    color: #38bdf8;
+    margin: 0;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.typing {
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+/* SECTIONS OVERALL */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section h3 {
+    color: #38bdf8;
+    margin-top: 30px;
+}
+
+/* SKILLS */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.skill-card {
+    background: #1e293b;
+    margin: 10px;
+    padding: 20px;
+    width: 120px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.skill-card i {
+    font-size: 30px;
+    color: #38bdf8;
+}
+
+.skill-card:hover {
+    transform: scale(1.1);
+    background: #334155;
+    box-shadow: 0 5px 15px rgba(56, 189, 248, 0.2);
+}
+
+/* PROJECTS */
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.project-card {
+    background: #1e293b;
+    margin: 15px;
+    padding: 20px;
+    width: 250px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+    background: #334155;
+    box-shadow: 0 5px 15px rgba(56, 189, 248, 0.2);
+}
+
+.project-card i {
+    font-size: 30px;
+    color: #38bdf8;
+}
+
+/* CONTACT */
+.contact a {
+    color: #38bdf8;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.contact i {
+    font-size: 20px;
+    margin: 10px;
+    color: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact i:hover {
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    background: #020617;
+    padding: 20px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+/* ======== MODAL POPUP STYLES ======== */
+.popup {
+    display: none; /* Hidden by default */
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85); /* Dark background overlay */
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+.popup-content {
+    background: #1e293b;
+    margin: 5% auto;
+    padding: 30px;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 12px;
+    position: relative;
+    text-align: left;
+    max-height: 85vh; /* So it doesn't overflow the screen */
+    overflow-y: auto;   /* Scroll if text is long */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.close {
+    position: absolute;
+    right: 25px;
+    top: 25px;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #94a3b8;
+    transition: 0.3s;
+    line-height: 1;
+}
+
+.close:hover {
+    color: #ef4444; /* red closing button on hover */
+}
+
+.popup-content h2 {
+    color: #38bdf8;
+    margin-top: 0;
+    padding-right: 40px; /* Make space for X button */
+}
+
+/* Tags for technologies used */
+.tech-container {
+    margin: 15px 0;
+}
+
+.tech-tag {
+    background: #334155;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+    display: inline-block;
+}
+
+/* Body styling for project details */
+.popup-content h3 {
+    color: #f1f5f9;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.popup-content p, .popup-content ul {
+    line-height: 1.6;
+    color: #cbd5e1;
+}
+
+.popup-content ul {
+    padding-left: 20px;
+}
+
+.popup-content li {
+    margin-bottom: 8px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h2>S.NIVETHA</h2>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Hello, I'm S.NIVETHA</h1>
+    <p>I am a <span class="typing"></span></p>
+    <p>Motivated Computer Science student and aspiring Full Stack Developer passionate about building real-world applications.<br>Strong knowledge of programming, web technologies, and database management.</p>
+</section>
+
+<!-- EDUCATION -->
+<section>
+    <h2>🎓 Education</h2>
+    <p><strong>B.E Computer Science and Engineering</strong></p>
+    <p>E.G.S Pillay Engineering College</p>
+</section>
+
+<!-- SKILLS WITH SEPARATED FRONTEND & BACKEND -->
+<section>
+    <h2>💻 Skills</h2>
+
+    <h3>Frontend</h3>
+    <div class="skills-container">
+        <div class="skill-card"><i class="fa-brands fa-html5"></i><p>HTML</p></div>
+        <div class="skill-card"><i class="fa-brands fa-css3-alt"></i><p>CSS</p></div>
+        <div class="skill-card"><i class="fa-brands fa-js"></i><p>JavaScript</p></div>
+    </div>
+
+    <h3>Backend & Database</h3>
+    <div class="skills-container">
+        <div class="skill-card"><i class="fa-brands fa-python"></i><p>Python</p></div>
+        <div class="skill-card"><i class="fa-solid fa-code"></i><p>Django</p></div>
+        <div class="skill-card"><i class="fa-solid fa-database"></i><p>MySQL</p></div>
+    </div>
+</section>
+
+<!-- PROJECTS WITH ALL-IN-ONE POPUPS -->
+<section>
+    <h2>🚀 Projects</h2>
+
+    <div class="projects-container">
+        <!-- Pass specific project keys into the function -->
+        <div class="project-card" onclick="openProject('job')">
+            <i class="fa-solid fa-briefcase"></i>
+            <h3>Job Board for Internships</h3>
+        </div>
+
+        <div class="project-card" onclick="openProject('journal')">
+            <i class="fa-solid fa-book"></i>
+            <h3>Daily Journal App</h3>
+        </div>
+
+        <div class="project-card" onclick="openProject('air')">
+            <i class="fa-solid fa-hand"></i>
+            <h3>Air Draw</h3>
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICATIONS / ACHIEVEMENTS -->
+<section>
+    <h2>🏆 Achievements</h2>
+    <p>• Won 2nd Prize in Code Debugging at AVC Engineering College Symposium.</p>
+    <p>• Participated in multiple hackathons showcasing problem solving and collaboration skills.</p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+    <h2>📞 Contact</h2>
+    <p>Email: <a href="mailto:nivethasakthivel318@gmail.com">nivethasakthivel318@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/nivetha-sakthivel" target="_blank">linkedin.com/in/nivetha-sakthivel</a></p>
+    <p>GitHub: <a href="https://github.com/Nivetha1009" target="_blank">github.com/Nivetha1009</a></p>
+    <div>
+        <a href="mailto:nivethasakthivel318@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://linkedin.com/in/nivetha-sakthivel" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/Nivetha1009" target="_blank"><i class="fa-brands fa-github"></i></a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 S.NIVETHA</p>
+</footer>
+
+<!-- ======== MODAL POPUP HTML ======== -->
+<div id="popup" class="popup">
+    <!-- Modal content lives here -->
+    <div class="popup-content">
+        <span class="close" onclick="closePopup()">&times;</span>
+        
+        <!-- Dynamic header title -->
+        <h2 id="popup-title"></h2>
+        
+        <!-- Dynamic tech stack tags -->
+        <div id="popup-tech" class="tech-container"></div>
+        
+        <!-- Dynamic specific details, description, features -->
+        <div id="popup-body"></div>
+    </div>
+</div>
+
+<script>
+/* ======== 1. TYPING EFFECT ======== */
+const roles = ["Full Stack Developer", "Web Developer", "Tech Enthusiast"];
+let i = 0, j = 0, current = "", isDeleting = false;
+
+function type() {
+    current = roles[i];
+    if (isDeleting) j--; else j++;
+    document.querySelector(".typing").textContent = current.substring(0, j);
+
+    if (!isDeleting && j === current.length) {
+        isDeleting = true;
+        setTimeout(type, 1000); // Wait 1s before deleting
+        return;
+    }
+
+    if (isDeleting && j === 0) {
+        isDeleting = false;
+        i = (i + 1) % roles.length; // Next word
+    }
+
+    setTimeout(type, isDeleting ? 50 : 100);
+}
+// Start the typing effect
+type();
+
+
+/* ======== 2. PROJECT DATA OBJECTS ======== */
+// This holds all the specific data for each project so everything is in one file.
+const projectsData = {
+    'job': {
+        title: 'Job Board for College Internships',
+        tech: ['HTML', 'CSS', 'JavaScript', 'Django', 'MySQL'],
+        body: `
+            <h3>About the Project</h3>
+            <p>A comprehensive web application designed to help college students find and apply for internships seamlessly. It serves as a bridge between students seeking valuable industry experience and companies looking for fresh talent.</p>
+            
+            <h3>Key Features</h3>
+            <ul>
+                <li>User authentication for students and recruiters.</li>
+                <li>Interactive job board with easy searching and filtering capabilities.</li>
+                <li>Profile management for students to showcase their skills and resume.</li>
+                <li>Recruiters can post internship opportunities and manage received applications.</li>
+            </ul>
+        `
+    },
+    'journal': {
+        title: 'Daily Journal Web Application',
+        tech: ['HTML', 'CSS', 'JavaScript'],
+        body: `
+            <h3>About the Project</h3>
+            <p>A personal daily journaling application that enables users to write, organize, and reflect upon their daily thoughts, tasks, and ideas in a secure and distraction-free digital environment.</p>
+            
+            <h3>Key Features</h3>
+            <ul>
+                <li>Create, read, update, and delete daily journal entries.</li>
+                <li>Modern, aesthetically pleasing writing interface.</li>
+                <li>User data processed locally for quick and responsive access.</li>
+                <li>Timestamps and robust categorization mechanisms.</li>
+            </ul>
+        `
+    },
+    'air': {
+        title: 'Air Draw',
+        tech: ['Python', 'OpenCV', 'MediaPipe'],
+        body: `
+            <h3>About the Project</h3>
+            <p>An innovative gesture-based drawing system that captures hand movements through a standard webcam and translates them into digital artwork in real-time, replacing the need for a physical mouse.</p>
+            
+            <h3>Key Features</h3>
+            <ul>
+                <li>Real-time hand and individual finger landmark tracking via live webcam.</li>
+                <li>Multiple brush color options controlled entirely by distinct finger gestures.</li>
+                <li>Smooth drawing mathematical algorithms designed to minimize visual jitter.</li>
+                <li>Live virtual canvas display dynamically merged directly over the camera feed.</li>
+            </ul>
+        `
+    }
+};
+
+
+/* ======== 3. MODAL LOGIC ======== */
+function openProject(projectId) {
+    const data = projectsData[projectId];
+    if(!data) return; // safeguard
+
+    // 1. Set Title
+    document.getElementById('popup-title').innerHTML = '<i class="fa-solid fa-folder-open"></i> ' + data.title;
+    
+    // 2. Build and Set Tech Tags
+    const tagsHtml = data.tech.map(t => '<span class="tech-tag">' + t + '</span>').join('');
+    document.getElementById('popup-tech').innerHTML = tagsHtml;
+    
+    // 3. Set Body structure (about, features)
+    document.getElementById('popup-body').innerHTML = data.body;
+
+    // 4. Show Modal
+    document.getElementById('popup').style.display = 'block';
+}
+
+function closePopup() {
+    document.getElementById('popup').style.display = 'none';
+}
+
+// 5. Close modal automatically if user clicks on the dark background overlay
+window.onclick = function(event) {
+    const popup = document.getElementById('popup');
+    if (event.target == popup) {
+        closePopup();
+    }
+}
+</script>
+
+</body>
+</html>
